@@ -1,0 +1,8 @@
+dbe6a96 Initialize Expense Tracker repository and documentation
+db865b2 Add validated Expense data model
+e9fe1ed Add expense collection manager
+73a79c5 Create command-line menu and expense entry
+6a17cac Implement JSON saving and default data file
+625a9b3 Add date-range expense filtering
+1083263 Implement CSV export for spreadsheet use
+116fae8 Add automated unit tests
