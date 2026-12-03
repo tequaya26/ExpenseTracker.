@@ -56,3 +56,12 @@ The project was developed in stages, with each Git commit representing a specifi
 
 **Te'Quaya Giddens**
 
+## Running Automated Tests
+
+To run the automated tests, open a terminal in the project folder and execute:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests check expense creation, input validation, expense management, filtering, JSON storage, and CSV exporting.
