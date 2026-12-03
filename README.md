@@ -1,8 +1,14 @@
+
 # Python Expense Tracker
 
-A multi-module command-line application for recording, viewing, filtering, saving, opening, and exporting personal expenses.
+**Developer:** Te'Quaya Giddens
+
+## Project Description
+
+The Python Expense Tracker is a multi-module command-line application developed to help users record, manage, organize, and track personal expenses. It allows users to add expenses, view records, calculate totals, filter transactions, save data in JSON format, and export records to CSV.
 
 ## Features
+
 - Add expenses with a date, category, description, and positive amount.
 - View expenses and calculate totals.
 - Filter by start date, end date, category, or a combination.
@@ -11,10 +17,12 @@ A multi-module command-line application for recording, viewing, filtering, savin
 - Input validation and clear error messages.
 
 ## Requirements
+
 - Python 3.9 or newer
 - No third-party packages are required.
 
-## Run the application
+## How to Run the Application
+
 Open a terminal in the project folder and run:
 
 ```bash
@@ -23,13 +31,16 @@ python main.py
 
 The application loads `data/expenses.json` automatically when it exists. Use menu option 4 to save changes.
 
-## JSON format
+## JSON Format
+
 Expense files contain a JSON list. Each item has `expense_date` (YYYY-MM-DD), `category`, `description`, and `amount`.
 
-## CSV export
+## CSV Export
+
 Choose menu option 6. The default output is `exports/expenses.csv`, which can be opened in Microsoft Excel.
 
-## Project modules
+## Project Modules
+
 - `main.py`: command-line menu and user interaction
 - `expense.py`: expense model and validation
 - `expense_manager.py`: in-memory expense operations
@@ -37,5 +48,11 @@ Choose menu option 6. The default output is `exports/expenses.csv`, which can be
 - `filters.py`: date and category filtering
 - `exporter.py`: CSV export
 
-## Development history
-The Git repository contains staged development commits for the project. Each commit represents a focused implementation step.
+## Development History
+
+The project was developed in stages, with each Git commit representing a specific implementation step. The development history documents the progression from the initial project setup through the implementation of the expense model, expense management, JSON storage, filtering, CSV exporting, and automated testing.
+
+## Developer
+
+**Te'Quaya Giddens**
+
