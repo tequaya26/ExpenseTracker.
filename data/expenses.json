@@ -1,1 +1,8 @@
-[]
+[
+    {
+        "expense_date": "2026-12-03",
+        "category": "food",
+        "description": "lunch",
+        "amount": 500.0
+    }
+]
